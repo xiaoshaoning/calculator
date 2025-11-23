@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Style Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <!-- Display -->
+            <div class="display-container">
+                <div id="display" class="display">0</div>
+            </div>
+
+            <!-- Buttons Grid -->
+            <div class="buttons-grid">
+                <!-- Row 1 -->
+                <button class="btn btn-light-gray" onclick="calculator.handle_button_click('C')">C</button>
+                <button class="btn btn-light-gray" onclick="calculator.handle_button_click('+/−')">+/−</button>
+                <button class="btn btn-light-gray" onclick="calculator.handle_button_click('%')">%</button>
+                <button class="btn btn-orange" onclick="calculator.handle_button_click('/')">÷</button>
+
+                <!-- Row 2 -->
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('7')">7</button>
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('8')">8</button>
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('9')">9</button>
+                <button class="btn btn-orange" onclick="calculator.handle_button_click('*')">×</button>
+
+                <!-- Row 3 -->
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('4')">4</button>
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('5')">5</button>
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('6')">6</button>
+                <button class="btn btn-orange" onclick="calculator.handle_button_click('-')">−</button>
+
+                <!-- Row 4 -->
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('1')">1</button>
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('2')">2</button>
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('3')">3</button>
+                <button class="btn btn-orange" onclick="calculator.handle_button_click('+')">+</button>
+
+                <!-- Row 5 -->
+                <button class="btn btn-dark-gray btn-zero" onclick="calculator.handle_button_click('0')">0</button>
+                <button class="btn btn-dark-gray" onclick="calculator.handle_button_click('.')">.</button>
+                <button class="btn btn-orange" onclick="calculator.handle_button_click('=')">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
